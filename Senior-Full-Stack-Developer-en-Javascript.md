@@ -40,3 +40,5 @@ Angular, React, TypeScript, Lodash, Node.js, MongoDB, CSS
 * La posibilidad de liderar personas.
 * Influir en las decisiones tecnologicas.
 * Utilizar las soluciones mas sofisticadas que existen actualmente 
+
+Si estás interesada o interesado envíanos tu CV a: rrhh@flexibleplaces.com o llama al 649 256 061
