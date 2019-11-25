@@ -1,4 +1,4 @@
-# Javascript Senior Full Stack Developer
+# Senior Full Stack Developer en Javascript
 
 ## Descripción
 
